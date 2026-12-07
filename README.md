@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD RIPD
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square)](LICENSE.md)
+
 LGPD data protection impact assessments (RIPD, art. 38) for [Laravel for Go](https://go.laravel.com): describe a processing activity's necessity, score its risks (likelihood x impact, 1 to 3, LINDDUN threats) before and after the measures, record the DPO opinion, approve it and review it periodically. `Candidates` lists the [laravel-go-lgpd-records](https://github.com/jeffersongoncalves/laravel-go-lgpd-records) activities the ANPD is likely to ask one for.
 
 Go port of [jeffersongoncalves/laravel-lgpd-ripd](https://github.com/jeffersongoncalves/laravel-lgpd-ripd).
